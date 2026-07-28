@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Josh's Garden Services</title>
+<meta name="description" content="Get a free quote from Josh's Garden Services, Weston-super-Mare. Call 07497 105948 or send an enquiry — we aim to respond within 24 hours.">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="images/logo.png" alt="Josh's Garden Services logo" class="logo">
+      <span class="logo-text">Josh's Garden Services</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:07497105948" class="btn btn-call">07497 105948</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Get a Free Quote</h1>
+    <p>Tell us about your garden and we'll get back to you — usually within 24 hours.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container contact-inner">
+    <div class="contact-details">
+      <p><span class="label">Phone:</span> <a href="tel:07497105948">07497 105948</a></p>
+      <p><span class="label">Address:</span> <a href="https://maps.app.goo.gl/JoshsGardenServicesWSM" target="_blank" rel="noopener">239 Coleridge Rd, Weston-super-Mare, BS23 3UR</a></p>
+      <p><span class="label">Hours:</span> Open 24 hours, 7 days a week</p>
+    </div>
+
+    <div class="contact-form-wrap">
+      <!-- Using mailto: as a no-backend fallback. Josh should connect this to a real
+           email/form service like Formspree (https://formspree.io) for reliable delivery. -->
+      <form action="mailto:07497105948@sms.placeholder" method="post" enctype="text/plain" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message / describe your job</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Enquiry</button>
+        <p class="form-note">We aim to respond within 24 hours.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="operating-area">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Where We Work</h2>
+      <span class="heading-line"></span>
+    </div>
+    <p>We cover Weston-super-Mare and the surrounding Somerset area, including Clevedon, Nailsea, Portishead, Burnham-on-Sea, and nearby villages. Not sure if we cover your area? Give us a call.</p>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d79456.57!2d-2.9767!3d51.3462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4871f97c9e7e48b1%3A0xb5b573e4e337997b!2sJosh's%20garden%20services!5e0!3m2!1sen!2suk!4v1" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" title="Map of Weston-super-Mare service area"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col-brand">
+      <img src="images/logo.png" alt="Josh's Garden Services logo" class="footer-logo">
+      <div>
+        <div>Josh's Garden Services</div>
+        <div class="footer-tagline">Local gardening &amp; landscaping in Weston-super-Mare</div>
+      </div>
+    </div>
+    <div class="footer-col-contact">
+      <p><a href="tel:07497105948">07497 105948</a></p>
+      <p><a href="https://maps.app.goo.gl/JoshsGardenServicesWSM" target="_blank" rel="noopener">239 Coleridge Rd, Weston-super-Mare, BS23 3UR</a></p>
+      <p>Open 24 hours, 7 days a week</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    &copy; 2025 Josh's Garden Services. All rights reserved.
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
